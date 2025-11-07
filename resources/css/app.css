@@ -1,0 +1,377 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../../node_modules/flowbite";
+
+/* ==== Pengumuman Section Styles ==== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Batasi deskripsi menjadi 3 baris */
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Hilangkan scrollbar horizontal */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Card hover animasi */
+.card-hover {
+    transition: transform 0.3s ease;
+}
+.card-hover:hover {
+    transform: scale(1.05);
+}
+
+/* Section judul */
+.section-title {
+    @apply text-3xl font-bold text-gray-800 mb-3;
+}
+
+/* Section deskripsi */
+.section-subtitle {
+    @apply text-gray-500;
+}
+
+/* Tombol hijau kecil di bawah */
+/* .dot-button {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 9999px;
+    background-color: #4ade80;
+} */
+
+.service-card {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    background-color: white;
+    color: #1f2937; /* teks jadi abu tua */
+    transform: translateY(-5px);
+}
+
+.service-card:hover a {
+    color: #f97316; /* oranye */
+}
+
+.team-card {
+    position: relative;
+    width: 210px;
+}
+
+.team-card img {
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover img {
+    transform: scale(1.05);
+}
+
+.team-card div {
+    transition: all 0.3s ease;
+}
+
+.team-card:hover div {
+    transform: translateY(-3px);
+}
+
+/* Hilangkan scrollbar tapi tetap bisa scroll */
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+.scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .dot-button {
+        width: 10px;
+        height: 10px;
+        background-color: #d1d5db;
+        border-radius: 50%;
+        transition: background-color 0.3s;
+    }
+    .dot-button:hover {
+        background-color: #f97316;
+    }
+
+    .line-clamp-3 {
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    @keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tambahkan ke Tailwind dengan prefix animate- */
+.animate-fadeSlideUp {
+    animation: fadeSlideUp 1s ease-out forwards;
+}
+
+/* Delay custom (bisa diatur manual) */
+.delay-300 {
+    animation-delay: 0.3s;
+}
+
+/* Background zoom effect */
+@keyframes zoomOut {
+    0% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate-zoomOut {
+    animation: zoomOut 10s ease-out forwards;
+}
+
+@keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideUp 0.8s ease-out forwards;
+}
+.delay-200 {
+    animation-delay: 0.2s;
+}
+
+.hidden-modal {
+    display: none;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.modal-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Modal Container */
+.modal-container {
+    position: relative;
+    width: 100%;
+    max-width: 28rem;
+    margin: auto;
+}
+
+/* Modal Content */
+.modal-content {
+    position: relative;
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .modal-content {
+        background-color: #374151;
+    }
+    .modal-title {
+        color: #9CA3AF;
+    }
+}
+
+/* Close Button */
+.modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.625rem;
+    background-color: transparent;
+    color: #9CA3AF;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.375rem;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.modal-close:hover {
+    background-color: #E5E7EB;
+    color: #111827;
+}
+
+@media (prefers-color-scheme: dark) {
+    .modal-close:hover {
+        background-color: #4B5563;
+        color: white;
+    }
+}
+
+/* Modal Body */
+.modal-body {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* Modal Icon */
+.modal-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin: 0 auto 1rem;
+    color: #9CA3AF;
+}
+
+@media (prefers-color-scheme: dark) {
+    .modal-icon {
+        color: #D1D5DB;
+    }
+}
+
+/* Modal Title */
+.modal-title {
+    margin-bottom: 1.25rem;
+    font-size: 1.125rem;
+    font-weight: 400;
+    color: #6B7280;
+}
+
+/* Modal Actions */
+.modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+/* Confirm Button */
+.btn-confirm {
+    color: white;
+    background-color: #DC2626;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.625rem 1.25rem;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.btn-confirm:hover {
+    background-color: #B91C1C;
+}
+
+.btn-confirm:focus {
+    outline: none;
+    ring: 4px;
+    ring-color: rgba(220, 38, 38, 0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+    .btn-confirm:focus {
+        ring-color: rgba(127, 29, 29, 0.5);
+    }
+}
+
+/* Cancel Button */
+.btn-cancel {
+    color: #6B7280;
+    background-color: white;
+    border: 1px solid #D1D5DB;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.625rem 1.25rem;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.btn-cancel:hover {
+    background-color: #F3F4F6;
+    color: #111827;
+}
+
+.btn-cancel:focus {
+    outline: none;
+    ring: 4px;
+    ring-color: rgba(209, 213, 219, 0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+    .btn-cancel {
+        background-color: #374151;
+        color: #D1D5DB;
+        border-color: #4B5563;
+    }
+    .btn-cancel:hover {
+        background-color: #4B5563;
+        color: white;
+    }
+    .btn-cancel:focus {
+        ring-color: rgba(75, 85, 99, 0.5);
+    }
+}
+
+/* Animation */
+.modal-overlay.active .modal-content {
+    animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
