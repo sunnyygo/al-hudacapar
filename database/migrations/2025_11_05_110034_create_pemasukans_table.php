@@ -1,32 +1,26 @@
 <?php
 
-use Illuminate\Database\Migrations\Migration;
-use Illuminate\Database\Schema\Blueprint;
-use Illuminate\Support\Facades\Schema;
+namespace App\Imports;
 
-return new class extends Migration
+use App\Models\Pemasukan;
+use Illuminate\Support\Carbon;
+use Maatwebsite\Excel\Concerns\ToModel;
+use Maatwebsite\Excel\Concerns\WithHeadingRow;
+
+class PemasukanImport implements ToModel, WithHeadingRow
 {
-    /**
-     * Run the migrations.
-     */
-    public function up(): void
+    public function model(array $row)
     {
-        Schema::create('pemasukans', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('donasi_id')->nullable()->constrained('donasis')->onDelete('set null');
-            $table->date('tanggal');
-            $table->decimal('jumlah', 15, 2);
-            $table->text('keterangan')->nullable();
-            $table->timestamps();
-        });
+        // Lewati baris kosong
+        if (empty($row['tanggal']) || empty($row['jumlah'])) {
+            return null;
+        }
 
+        return new Pemasukan([
+            'donasi_id'  => $row['donasi_id'] ?? null,
+            'tanggal'    => Carbon::parse($row['tanggal'])->format('Y-m-d'),
+            'jumlah'     => (float) $row['jumlah'],
+            'keterangan' => $row['keterangan'] ?? null,
+        ]);
     }
-
-    /**
-     * Reverse the migrations.
-     */
-    public function down(): void
-    {
-        Schema::dropIfExists('pemasukans');
-    }
-};
+}

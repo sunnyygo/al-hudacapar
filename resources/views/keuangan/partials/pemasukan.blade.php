@@ -8,10 +8,9 @@
                         <label for="search" class="sr-only">Cari</label>
                         <div class="relative w-full">
                             <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
-                                <svg aria-hidden="true" class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="currentColor"
-                                    viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" clip-rule="evenodd"
-                                        d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 
+                                <svg aria-hidden="true" class="w-5 h-5 text-gray-500 dark:text-gray-400"
+                                    fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817
                                         4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" />
                                 </svg>
                             </div>
@@ -43,20 +42,30 @@
                         dark:bg-primary-600 dark:hover:bg-primary-700 focus:outline-none dark:focus:ring-primary-800"
                         data-modal-target="defaultModalPemasukan" data-modal-toggle="defaultModalPemasukan">
                         <svg class="h-3.5 w-3.5 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                            <path clip-rule="evenodd" fill-rule="evenodd"
-                                d="M10 3a1 1 0 011 1v5h5a1 1 0 110 
-                                2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 
+                            <path clip-rule="evenodd" fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110
+                                2h-5v5a1 1 0 11-2 0v-5H4a1 1 0
                                 110-2h5V4a1 1 0 011-1z" />
                         </svg>
                         Tambah Pemasukan
+                    </button>
+                    <button type="button"
+                        class="flex items-center justify-center text-white bg-primary-700 hover:bg-primary-800 
+                        focus:ring-4 focus:ring-primary-300 font-medium rounded-lg text-sm px-4 py-2 
+                        dark:bg-primary-600 dark:hover:bg-primary-700 focus:outline-none dark:focus:ring-primary-800"
+                        data-modal-target="defaultModalImportPemasukan" data-modal-toggle="defaultModalImportPemasukan">
+                        <svg class="h-3.5 w-3.5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path clip-rule="evenodd" fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110
+                                2h-5v5a1 1 0 11-2 0v-5H4a1 1 0
+                                110-2h5V4a1 1 0 011-1z" />
+                        </svg>
+                        Import File
                     </button>
                 </div>
             </div>
 
             <div class="overflow-x-auto w-full">
                 <table class="min-w-full table-auto text-sm text-left text-gray-500 dark:text-gray-400">
-                    <thead
-                        class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                    <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
                         <tr>
                             <th scope="col" class="p-4">Tanggal</th>
                             <th scope="col" class="p-4">Jumlah</th>
@@ -95,24 +104,19 @@
                                             text-center text-white bg-primary-700 rounded-lg hover:bg-primary-800 
                                             focus:ring-4 focus:outline-none focus:ring-primary-300 
                                             dark:bg-primary-600 dark:hover:bg-primary-700"
-                                            data-id="{{ $p->id }}"
-                                            data-tanggal="{{ $p->tanggal }}"
-                                            data-jumlah="{{ $p->jumlah }}"
-                                            data-keterangan="{{ $p->keterangan }}"
+                                            data-id="{{ $p->id }}" data-tanggal="{{ $p->tanggal }}"
+                                            data-jumlah="{{ $p->jumlah }}" data-keterangan="{{ $p->keterangan }}"
                                             data-modal-target="UpdateModalPemasukan"
                                             data-modal-toggle="UpdateModalPemasukan">
                                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2"
                                                 viewBox="0 0 20 20" fill="currentColor">
-                                                <path
-                                                    d="M17.414 2.586a2 2 0 00-2.828 0L7 
-                                                    10.172V13h2.828l7.586-7.586a2 2 0 
+                                                <path d="M17.414 2.586a2 2 0 00-2.828 0L7
+                                                    10.172V13h2.828l7.586-7.586a2 2 0
                                                     000-2.828z" />
-                                                <path fill-rule="evenodd"
-                                                    d="M2 6a2 2 0 012-2h4a1 1 0 
-                                                    010 2H4v10h10v-4a1 1 0 
-                                                    112 0v4a2 2 0 01-2 
-                                                    2H4a2 2 0 01-2-2V6z"
-                                                    clip-rule="evenodd" />
+                                                <path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4a1 1 0
+                                                    010 2H4v10h10v-4a1 1 0
+                                                    112 0v4a2 2 0 01-2
+                                                    2H4a2 2 0 01-2-2V6z" clip-rule="evenodd" />
                                             </svg>
                                             Edit
                                         </button>
@@ -125,19 +129,17 @@
                                             dark:hover:bg-red-600">
                                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2"
                                                 viewBox="0 0 20 20" fill="currentColor">
-                                                <path fill-rule="evenodd"
-                                                    d="M9 2a1 1 0 00-.894.553L7.382 
-                                                    4H4a1 1 0 000 2v10a2 2 0 
-                                                    002 2h8a2 2 0 
-                                                    002-2V6a1 1 0 
-                                                    100-2h-3.382l-.724-1.447A1 1 0 
-                                                    0011 2H9zM7 8a1 1 0 
-                                                    012 0v6a1 1 0 
-                                                    11-2 0V8zm5-1a1 1 0 
-                                                    00-1 1v6a1 1 0 
-                                                    102 0V8a1 1 0 
-                                                    00-1-1z"
-                                                    clip-rule="evenodd" />
+                                                <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382
+                                                    4H4a1 1 0 000 2v10a2 2 0
+                                                    002 2h8a2 2 0
+                                                    002-2V6a1 1 0
+                                                    100-2h-3.382l-.724-1.447A1 1 0
+                                                    0011 2H9zM7 8a1 1 0
+                                                    012 0v6a1 1 0
+                                                    11-2 0V8zm5-1a1 1 0
+                                                    00-1 1v6a1 1 0
+                                                    102 0V8a1 1 0
+                                                    00-1-1z" clip-rule="evenodd" />
                                             </svg>
                                             Delete
                                         </button>
@@ -164,14 +166,13 @@
                     hover:text-gray-900 rounded-lg text-sm p-1.5 inline-flex items-center dark:hover:bg-gray-800 
                     dark:hover:text-white">
                     <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd"
-                            d="M4.293 4.293a1 1 0 011.414 0L10 
-                            8.586l4.293-4.293a1 1 0 
-                            111.414 1.414L11.414 10l4.293 
-                            4.293a1 1 0 01-1.414 
-                            1.414L10 11.414l-4.293 
-                            4.293a1 1 0 01-1.414-1.414L8.586 
-                            10 4.293 5.707a1 1 0 
+                        <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10
+                            8.586l4.293-4.293a1 1 0
+                            111.414 1.414L11.414 10l4.293
+                            4.293a1 1 0 01-1.414
+                            1.414L10 11.414l-4.293
+                            4.293a1 1 0 01-1.414-1.414L8.586
+                            10 4.293 5.707a1 1 0
                             010-1.414z" clip-rule="evenodd" />
                     </svg>
                 </button>
@@ -221,14 +222,13 @@
                     text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
                     data-modal-toggle="defaultModalPemasukan">
                     <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd"
-                            d="M4.293 4.293a1 1 0 011.414 
-                            0L10 8.586l4.293-4.293a1 1 0 
-                            111.414 1.414L11.414 10l4.293 
-                            4.293a1 1 0 01-1.414 
-                            1.414L10 11.414l-4.293 
-                            4.293a1 1 0 01-1.414-1.414L8.586 
-                            10 4.293 5.707a1 1 0 
+                        <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414
+                            0L10 8.586l4.293-4.293a1 1 0
+                            111.414 1.414L11.414 10l4.293
+                            4.293a1 1 0 01-1.414
+                            1.414L10 11.414l-4.293
+                            4.293a1 1 0 01-1.414-1.414L8.586
+                            10 4.293 5.707a1 1 0
                             010-1.414z" clip-rule="evenodd" />
                     </svg>
                 </button>
@@ -274,9 +274,8 @@
                     focus:ring-4 focus:outline-none focus:ring-primary-300 font-medium rounded-lg 
                     text-sm px-5 py-2.5 text-center dark:bg-primary-600 dark:hover:bg-primary-700">
                     <svg class="mr-1 -ml-1 w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd"
-                            d="M10 5a1 1 0 011 1v3h3a1 1 0 
-                            110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 
+                        <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0
+                            110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0
                             110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
                     </svg>
                     Tambah Pemasukan
@@ -286,13 +285,70 @@
     </div>
 </div>
 
+<div id="defaultModalImportPemasukan" tabindex="-1" aria-hidden="true"
+    class="backdrop-blur-md hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 
+    justify-center items-center w-full md:inset-0 h-modal md:h-full">
+    <div class="relative p-4 w-full max-w-2xl h-full md:h-auto">
+        <div class="relative p-4 bg-white rounded-lg shadow dark:bg-gray-800 sm:p-5">
+            <div class="flex justify-between items-center pb-4 mb-4 rounded-t border-b sm:mb-5 dark:border-gray-600">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
+                    Import Data Pemasukan
+                </h3>
+                <button type="button"
+                    class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg 
+                    text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
+                    data-modal-toggle="defaultModalImportPemasukan">
+                    <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414
+                            0L10 8.586l4.293-4.293a1 1 0
+                            111.414 1.414L11.414 10l4.293
+                            4.293a1 1 0 01-1.414
+                            1.414L10 11.414l-4.293
+                            4.293a1 1 0 01-1.414-1.414L8.586
+                            10 4.293 5.707a1 1 0
+                            010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+
+            <form action="{{ route('pemasukan.import') }}" method="POST" enctype="multipart/form-data">
+                @csrf
+                <div class="grid gap-4 mb-4 sm:grid-cols-2">
+                    <div class="sm:col-span-2">
+                        <label for="file"
+                            class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Upload File Excel</label>
+                        <input type="file" name="file" id="file" accept=".xlsx,.xls,.csv"
+                            class="block w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 cursor-pointer focus:outline-none dark:bg-gray-700 dark:border-gray-600 dark:text-gray-400">
+                        <p class="mt-1 text-xs text-gray-500 dark:text-gray-300">
+                            Upload file Excel dengan format .xlsx, .xls, atau .csv
+                        </p>
+                    </div>
+                </div>
+                <button type="submit"
+                    class="text-white inline-flex items-center bg-primary-700 hover:bg-primary-800 
+                    focus:ring-4 focus:outline-none focus:ring-primary-300 font-medium rounded-lg 
+                    text-sm px-5 py-2.5 text-center dark:bg-primary-600 dark:hover:bg-primary-700">
+                    <svg class="mr-1 -ml-1 w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0
+                            110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0
+                            110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
+                    </svg>
+                    Import Excel
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
 <!-- Modal Update Pemasukan -->
 <div id="UpdateModalPemasukan" tabindex="-1" aria-hidden="true"
     class="backdrop-blur-md hidden overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center 
     items-center w-full md:inset-0 h-modal md:h-full">
     <div class="relative p-4 w-full max-w-2xl max-h-[90vh]">
         <div class="relative p-4 bg-white rounded-lg shadow dark:bg-gray-800 sm:p-5">
-            <div class="flex justify-between items-center pb-4 mb-4 rounded-t border-b 
+            <div
+                class="flex justify-between items-center pb-4 mb-4 rounded-t border-b 
                 sm:mb-5 dark:border-gray-600">
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
                     Update Pemasukan
@@ -303,14 +359,13 @@
                     dark:hover:bg-gray-600 dark:hover:text-white"
                     data-modal-toggle="UpdateModalPemasukan">
                     <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd"
-                            d="M4.293 4.293a1 1 0 
-                            011.414 0L10 8.586l4.293-4.293a1 1 0 
-                            111.414 1.414L11.414 10l4.293 
-                            4.293a1 1 0 01-1.414 
-                            1.414L10 11.414l-4.293 
-                            4.293a1 1 0 01-1.414-1.414L8.586 
-                            10 4.293 5.707a1 1 0 
+                        <path fill-rule="evenodd" d="M4.293 4.293a1 1 0
+                            011.414 0L10 8.586l4.293-4.293a1 1 0
+                            111.414 1.414L11.414 10l4.293
+                            4.293a1 1 0 01-1.414
+                            1.414L10 11.414l-4.293
+                            4.293a1 1 0 01-1.414-1.414L8.586
+                            10 4.293 5.707a1 1 0
                             010-1.414z" clip-rule="evenodd" />
                     </svg>
                 </button>
@@ -338,8 +393,7 @@
                             w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:text-white">
                     </div>
                     <div class="sm:col-span-2">
-                        <label for="keterangan"
-                            class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">
+                        <label for="keterangan" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">
                             Keterangan
                         </label>
                         <textarea type="text" name="keterangan" id="keterangan"
@@ -359,44 +413,44 @@
 
 <script>
     document.addEventListener("DOMContentLoaded", () => {
-    // Ganti ke ID form penghapusan yang benar di HTML (deleteFormPemasukan)
-    const deleteFormPemasukan = document.getElementById('deleteFormPemasukan'); 
-    // Ganti ke ID modal yang benar di HTML (delete-modal-pemasukan)
-    const deleteModalEl = document.getElementById('delete-modal-pemasukan');
+        // Ganti ke ID form penghapusan yang benar di HTML (deleteFormPemasukan)
+        const deleteFormPemasukan = document.getElementById('deleteFormPemasukan');
+        // Ganti ke ID modal yang benar di HTML (delete-modal-pemasukan)
+        const deleteModalEl = document.getElementById('delete-modal-pemasukan');
 
-    // Inisialisasi modal menggunakan ID yang benar
-    const deletePemasukanModal = new Modal(deleteModalEl); 
-    
-    // ----------------------------------------------------
-    // LOGIC PEMBUKAAN MODAL (Disesuaikan untuk Pemasukan)
-    // ----------------------------------------------------
-    // Menargetkan tombol dengan class 'btn-delete'
-    document.querySelectorAll('.btn-delete').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const id = btn.dataset.id;
-            // const jenis = btn.dataset.jenis; // Tidak perlu lagi jika modal spesifik
+        // Inisialisasi modal menggunakan ID yang benar
+        const deletePemasukanModal = new Modal(deleteModalEl);
 
-            // Mengatur action form: /keuangan-admin/{id}
-            // Asumsi: Anda menggunakan rute yang sama untuk menghapus pemasukan
-            deleteFormPemasukan.action = `/keuangan-admin/${id}`; 
-            // Tidak perlu mengatur input jenis karena modal sudah spesifik untuk Pemasukan
+        // ----------------------------------------------------
+        // LOGIC PEMBUKAAN MODAL (Disesuaikan untuk Pemasukan)
+        // ----------------------------------------------------
+        // Menargetkan tombol dengan class 'btn-delete'
+        document.querySelectorAll('.btn-delete').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const id = btn.dataset.id;
+                // const jenis = btn.dataset.jenis; // Tidak perlu lagi jika modal spesifik
 
-            deletePemasukanModal.show(); // Tampilkan modal
+                // Mengatur action form: /keuangan-admin/{id}
+                // Asumsi: Anda menggunakan rute yang sama untuk menghapus pemasukan
+                deleteFormPemasukan.action = `/keuangan-admin/${id}`;
+                // Tidak perlu mengatur input jenis karena modal sudah spesifik untuk Pemasukan
+
+                deletePemasukanModal.show(); // Tampilkan modal
+            });
         });
-    });
 
-    // ----------------------------------------------------
-    // LOGIC PENUTUPAN MODAL MANUAL
-    // ----------------------------------------------------
-    // Targetkan semua tombol yang memiliki class 'close-modal' di dalam modal ini
-    document.querySelectorAll('.close-modal').forEach(closeBtn => {
-        closeBtn.addEventListener('click', (e) => {
-            e.preventDefault(); 
-            deletePemasukanModal.hide(); // Tutup modal menggunakan API Flowbite
+        // ----------------------------------------------------
+        // LOGIC PENUTUPAN MODAL MANUAL
+        // ----------------------------------------------------
+        // Targetkan semua tombol yang memiliki class 'close-modal' di dalam modal ini
+        document.querySelectorAll('.close-modal').forEach(closeBtn => {
+            closeBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                deletePemasukanModal.hide(); // Tutup modal menggunakan API Flowbite
+            });
         });
+
     });
-    
-});
 </script>
 
 <script>

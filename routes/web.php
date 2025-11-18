@@ -40,6 +40,8 @@ Route::middleware('auth')->group(function () {
     Route::resource('gallery-admin', GalleryController::class);
     Route::resource('donasi-admin', DonasiController::class);
     Route::resource('keuangan-admin', KeuanganController::class);
+    Route::post('/import-pemasukan', [KeuanganController::class, 'upload'])->name('pemasukan.import');
+    Route::post('/import-pengeluaran', [KeuanganController::class, 'uploadPengeluaran'])->name('pengeluaran.import');
     Route::resource('kritik-admin', KritikController::class);
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
